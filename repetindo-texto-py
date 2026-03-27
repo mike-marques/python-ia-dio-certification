@@ -1,0 +1,8 @@
+# 2️⃣ Repetindo Texto
+# Recebe uma palavra e um número e repete a palavra a quantidade de vezes informada.
+# Mostra como trabalhar com repetição de strings e números.
+
+palavra = input("Digite uma palavra: ")
+vezes = int(input("Digite quantas vezes quer repetir: "))
+resultado = palavra * vezes
+print("Resultado:", resultado)
